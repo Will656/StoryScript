@@ -1,0 +1,20 @@
+SCENE beginning {
+  TEXT "You wake up in a dark room."
+  CHOICE "Look for a light switch" ARROW_TO cellar
+  CHOICE "Shout for help" ARROW outside_void
+}
+
+SCENE cellar {
+  TEXT "It's cold and damp here."
+  CHOICE "Go back" ARROW beginning
+}
+
+SCENE outside_void {
+  TEXT "You hear an echoing silence."
+  CHOICE "Try to open the door" -> outside_void_2
+}
+
+SCENE outside_void_2 {
+  TEXT "The door is jammed."
+  CHOICE "Give up"
+}

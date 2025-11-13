@@ -1,0 +1,38 @@
+SCENE start {
+    text "Welcome to the adventure!"
+    text "You are standing at a crossroad."
+    choice "Go left" -> forest
+    choice "Go right" -> village
+}
+
+SCENE forest {
+    text "You enter a dark forest."
+    text "You hear strange noises all around you."
+    choice "Continue deeper" -> deep_forest
+    choice "Go back" -> start
+}
+
+SCENE village {
+    text "You arrive at a small village."
+    text "People seem friendly here."
+    choice "Talk to villagers" -> village_center
+    choice "Return to crossroad" -> start
+}
+
+SCENE deep_forest {
+    text "You are now deep in the forest."
+    text "It's getting harder to see."
+    choice "Turn back" -> forest
+}
+
+SCENE village_center {
+    text "You are in the village center."
+    text "An old man approaches you."
+    choice "Talk to him" -> old_man
+    choice "Go back" -> village
+}
+
+SCENE old_man {
+    text "The old man tells you about a hidden treasure."
+    choice "Thank him and go back" -> village_center
+}
